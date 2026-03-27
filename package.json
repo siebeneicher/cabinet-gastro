@@ -1,0 +1,55 @@
+{
+  "name": "cabinet-abdellatif",
+  "version": "1.0.0",
+  "description": "Abdellatif Cabinet Gastro — Gastroenterology practice management",
+  "author": "Cabinet Abdellatif",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "ng:serve": "ng serve",
+    "ng:build": "ng build",
+    "electron:compile": "tsc -p tsconfig.electron.json",
+    "electron:dev": "concurrently \"ng serve\" \"wait-on http://localhost:4200 && cross-env NODE_ENV=development electron .\"",
+    "build": "npm run ng:build && npm run electron:compile",
+    "start": "npm run build && electron-forge start",
+    "package": "npm run build && electron-forge package",
+    "make": "npm run build && electron-forge make",
+    "test": "npx playwright test",
+    "test:watch": "npx playwright test --ui",
+    "postinstall": "npx electron-rebuild"
+  },
+  "config": {
+    "forge": "./forge.config.js"
+  },
+  "dependencies": {
+    "@angular/animations": "^19.0.0",
+    "@angular/cdk": "^19.0.0",
+    "@angular/common": "^19.0.0",
+    "@angular/compiler": "^19.0.0",
+    "@angular/core": "^19.0.0",
+    "@angular/forms": "^19.0.0",
+    "@angular/material": "^19.0.0",
+    "@angular/platform-browser": "^19.0.0",
+    "@angular/platform-browser-dynamic": "^19.0.0",
+    "@angular/router": "^19.0.0",
+    "better-sqlite3": "^12.8.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^19.0.0",
+    "@angular/cli": "^19.0.0",
+    "@angular/compiler-cli": "^19.0.0",
+    "@electron-forge/cli": "^7.6.0",
+    "@electron-forge/maker-dmg": "^7.6.0",
+    "@electron-forge/maker-squirrel": "^7.6.0",
+    "@electron-forge/maker-zip": "^7.6.0",
+    "@playwright/test": "^1.50.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "concurrently": "^9.0.0",
+    "cross-env": "^7.0.0",
+    "electron": "^34.0.0",
+    "typescript": "~5.6.0",
+    "wait-on": "^8.0.0"
+  }
+}

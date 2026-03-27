@@ -1,0 +1,14 @@
+@use '@angular/material' as mat;
+
+$cabinet-theme: mat.define-theme((
+  color: (theme-type: light, primary: mat.$azure-palette, tertiary: mat.$blue-palette),
+  typography: (brand-family: 'system-ui, -apple-system, sans-serif', plain-family: 'system-ui, -apple-system, sans-serif'),
+  density: (scale: 0),
+));
+
+$cabinet-dark-theme: mat.define-theme((
+  color: (theme-type: dark, primary: mat.$azure-palette, tertiary: mat.$blue-palette),
+));
+
+:root { @include mat.all-component-themes($cabinet-theme); }
+.dark-theme { @include mat.all-component-colors($cabinet-dark-theme); }

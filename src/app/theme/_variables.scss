@@ -1,0 +1,33 @@
+// Sidebar dimensions
+$sidebar-width: 260px;
+$sidebar-collapsed-width: 68px;
+$sidebar-transition-duration: 200ms;
+
+// Toolbar
+$toolbar-height: 64px;
+
+// Breakpoints
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 992px;
+$breakpoint-xl: 1200px;
+
+// Overlay panel
+$overlay-panel-default-width: 480px;
+
+// Spacing
+$content-padding: 24px;
+$content-padding-sm: 16px;
+
+// Z-index layers
+$z-index-sidebar: 100;
+$z-index-toolbar: 110;
+$z-index-overlay: 200;
+$z-index-dialog: 300;
+
+// Colors (semantic tokens referencing M3 theme)
+$surface-bg: var(--mat-sys-surface);
+$surface-container: var(--mat-sys-surface-container);
+$on-surface: var(--mat-sys-on-surface);
+$primary: var(--mat-sys-primary);
+$on-primary: var(--mat-sys-on-primary);
