@@ -898,7 +898,7 @@ $cabinet-dark-theme: mat.define-theme((
 ### Dual build pipeline
 
 ```
-ng build → dist/cabinet-abdellatif/
+ng build → dist/cabinet-gastro/
 tsc -p tsconfig.electron.json → dist-electron/
 electron-forge package/make → out/
 ```
@@ -947,7 +947,7 @@ module.exports = {
 if (process.env.NODE_ENV === 'development') {
   win.loadURL('http://localhost:4200');
 } else {
-  win.loadFile(path.join(__dirname, '..', 'dist', 'cabinet-abdellatif', 'browser', 'index.html'));
+  win.loadFile(path.join(__dirname, '..', 'dist', 'cabinet-gastro', 'browser', 'index.html'));
 }
 ```
 

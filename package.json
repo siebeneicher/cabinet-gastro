@@ -1,8 +1,8 @@
 {
-  "name": "cabinet-abdellatif",
+  "name": "cabinet-gastro",
   "version": "1.0.0",
   "description": "Abdellatif Cabinet Gastro — Gastroenterology practice management",
-  "author": "Cabinet Abdellatif",
+  "author": "Cabinet Gastro",
   "main": "dist-electron/main.js",
   "scripts": {
     "ng:serve": "ng serve",

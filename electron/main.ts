@@ -23,7 +23,7 @@ function createWindow(): void {
     mainWindow.loadURL('http://localhost:4200');
   } else {
     mainWindow.loadFile(
-      path.join(__dirname, '..', 'dist', 'cabinet-abdellatif', 'browser', 'index.html')
+      path.join(__dirname, '..', 'dist', 'cabinet-gastro', 'browser', 'index.html')
     );
   }
 
