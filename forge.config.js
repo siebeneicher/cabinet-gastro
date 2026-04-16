@@ -1,6 +1,7 @@
 module.exports = {
   packagerConfig: {
     asar: true,
+    arch: 'arm64',
     ignore: [
       /^\/src$/,
       /^\/electron$/,
